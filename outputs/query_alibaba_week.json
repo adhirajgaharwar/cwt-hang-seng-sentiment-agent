@@ -1,0 +1,174 @@
+{
+  "query": "What is the sentiment on Alibaba (9988.HK) this week?",
+  "sentiment": "neutral",
+  "confidence": 0.77,
+  "summary": "Sentiment on Alibaba Group Holding Limited (9988.HK) is neutral (score 0.14, confidence 77%) from 16 posts across 5 sources over the last 7 days. Trend: declining. Current price 84.55 HKD. Predicted price at n+1: 82.86 (-2.00%).",
+  "sources": [
+    {
+      "source": "Yahoo Finance News",
+      "sentiment": "neutral",
+      "score": 0.042,
+      "weight": 0.3,
+      "post_count": 8,
+      "data_status": "live",
+      "note": "8 live headlines from Yahoo Finance.",
+      "sample_posts": [
+        {
+          "text": "Jensen Huang’s Senate Grilling Felt Like “America’s Jack Ma Moment,” per Sequoia’s Shaun Maguire. Alibaba Shows What Came Next",
+          "author": "TIKR",
+          "timestamp": "2026-12-07T05:40:58Z",
+          "score": 0.0
+        },
+        {
+          "text": "Cathie Wood, David Tepper and Another Famous Investor Own Alibaba. Here’s Who Sold Recently",
+          "author": "TIKR",
+          "timestamp": "2026-12-07T00:50:19Z",
+          "score": 0.0
+        },
+        {
+          "text": "Alibaba’s Qwen4 Matched Claude Sonnet 5.5 on Accounting at 1/167th of the Cost. Bad News for Anthropic",
+          "author": "TIKR",
+          "timestamp": "2026-12-06T21:05:28Z",
+          "score": 0.0
+        }
+      ]
+    },
+    {
+      "source": "Reddit (sample data)",
+      "sentiment": "neutral",
+      "score": 0.0,
+      "weight": 0.2,
+      "post_count": 3,
+      "data_status": "sample",
+      "note": "Live source unavailable (Reddit returned HTTP 403 (blocked).). Showing clearly-labelled sample data instead.",
+      "sample_posts": [
+        {
+          "text": "Weak guidance from Alibaba again. The street wanted more and the stock is paying for it.",
+          "author": "sample_user_624",
+          "timestamp": "2026-12-05T17:27:22.608671Z",
+          "score": -0.333,
+          "is_sample": true
+        },
+        {
+          "text": "Every rally in Alibaba gets sold. Not touching it until it holds above the recent high for a week.",
+          "author": "sample_user_652",
+          "timestamp": "2026-12-04T19:27:22.608671Z",
+          "score": 0.333,
+          "is_sample": true
+        },
+        {
+          "text": "Trimmed some Alibaba after the pop. Valuation looks fair now, waiting for the next earnings to decide.",
+          "author": "sample_user_627",
+          "timestamp": "2026-12-03T13:27:22.608671Z",
+          "score": 0.0,
+          "is_sample": true
+        }
+      ]
+    },
+    {
+      "source": "LIHKG (sample data)",
+      "sentiment": "neutral",
+      "score": 0.0,
+      "weight": 0.2,
+      "post_count": 3,
+      "data_status": "sample",
+      "note": "Live source unavailable (LIHKG API returned HTTP 404.). Showing clearly-labelled sample data instead.",
+      "sample_posts": [
+        {
+          "text": "大盘拖累，阿里巴巴跟跌，短期先观望。",
+          "author": "sample_user_273",
+          "timestamp": "2026-12-04T04:27:23.086576Z",
+          "score": -0.333,
+          "is_sample": true
+        },
+        {
+          "text": "外资在买阿里巴巴，但散户还在抛，分歧很大。",
+          "author": "sample_user_380",
+          "timestamp": "2026-12-03T19:27:23.086576Z",
+          "score": 0.0,
+          "is_sample": true
+        },
+        {
+          "text": "阿里巴巴回购力度不错，逢低慢慢吸。",
+          "author": "sample_user_314",
+          "timestamp": "2026-11-30T18:27:23.086576Z",
+          "score": 0.333,
+          "is_sample": true
+        }
+      ]
+    },
+    {
+      "source": "AAStocks (sample data)",
+      "sentiment": "moderately_positive",
+      "score": 0.333,
+      "weight": 0.15,
+      "post_count": 1,
+      "data_status": "sample",
+      "note": "Live source unavailable (AAStocks page loaded but no matching headlines found.). Showing clearly-labelled sample data instead.",
+      "sample_posts": [
+        {
+          "text": "Alibaba shares rose after the broker upgraded the stock, citing stronger demand and a better margin outlook.",
+          "author": "sample_user_465",
+          "timestamp": "2026-12-03T08:27:26.652562Z",
+          "score": 0.333,
+          "is_sample": true
+        }
+      ]
+    },
+    {
+      "source": "Xueqiu (sample data)",
+      "sentiment": "very_positive",
+      "score": 0.5,
+      "weight": 0.15,
+      "post_count": 1,
+      "data_status": "sample",
+      "note": "Live source unavailable (Xueqiu request failed (WAF challenge): HTTP Error 400: Bad Request). Showing clearly-labelled sample data instead.",
+      "sample_posts": [
+        {
+          "text": "阿里巴巴三季度利润增长超预期，云计算是最大亮点。",
+          "author": "sample_user_907",
+          "timestamp": "2026-12-07T11:27:29.265954Z",
+          "score": 0.5,
+          "is_sample": true
+        }
+      ]
+    }
+  ],
+  "key_topics": [
+    "AI",
+    "EV",
+    "demand",
+    "earnings",
+    "guidance"
+  ],
+  "sentiment_trend": "declining",
+  "window_days": 7,
+  "data_note": "Live data from: Yahoo Finance News. Sample data (clearly labelled, used because the live source is blocked) from: Reddit (sample data), LIHKG (sample data), AAStocks (sample data), Xueqiu (sample data).",
+  "generated_at_utc": "2026-12-07T14:27:29.707624Z",
+  "model_note": "Rule-based multilingual keyword sentiment (no LLM key set); n+1 price forecast is a momentum OLS baseline plus a small sentiment tilt (see README for validation limits).",
+  "ticker": "9988.HK",
+  "asset_name": "Alibaba Group Holding Limited",
+  "exchange": "HKG",
+  "current_price": 84.55,
+  "currency": "HKD",
+  "direction": "neutral",
+  "position": "none",
+  "support": 80.94999694824219,
+  "resistance": 89.30000305175781,
+  "pivot": 84.77,
+  "momentum_5d_pct": -5.0,
+  "momentum_10d_pct": 1.81,
+  "prediction": {
+    "predicted_price": 82.86,
+    "predicted_change_pct": -2.0,
+    "model": "momentum OLS + sentiment tilt; sentiment tilt (heuristic, max +/-0.2%)",
+    "backtest_price": {
+      "model": "momentum OLS (5-day and 10-day momentum -> next-day return)",
+      "held_out_days": 11,
+      "directional_accuracy": 0.545,
+      "mae_return": 0.02065,
+      "note": "Out-of-sample walk-forward test on price features only. Sentiment is not part of this backtest because the sentiment history covers only the last 10 days."
+    },
+    "backtest_sentiment": null
+  }
+}

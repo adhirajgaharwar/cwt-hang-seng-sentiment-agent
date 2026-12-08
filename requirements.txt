@@ -1,0 +1,6 @@
+# No third-party dependencies: Python 3.10+ standard library only.
+# Optional (all env-gated, none required to run):
+#   GOOGLE_API_KEY   - Google Gemini free tier, for the optional LLM sentiment blend
+#   EXA_API_KEY      - Exa (exa.com) free tier, for news sentiment
+#   APIFY_API_TOKEN  - Apify (apify.com) free tier, for social scraping
+#   APIFY_ACTOR_ID   - Apify actor to run (set together with APIFY_API_TOKEN)

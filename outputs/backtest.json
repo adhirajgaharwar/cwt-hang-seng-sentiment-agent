@@ -1,0 +1,72 @@
+{
+  "9988.HK": {
+    "model": "momentum OLS (5-day and 10-day momentum -> next-day return)",
+    "held_out_days": 11,
+    "directional_accuracy": 0.545,
+    "mae_return": 0.02065,
+    "note": "Out-of-sample walk-forward test on price features only. Sentiment is not part of this backtest because the sentiment history covers only the last 10 days."
+  },
+  "0700.HK": {
+    "model": "momentum OLS (5-day and 10-day momentum -> next-day return)",
+    "held_out_days": 11,
+    "directional_accuracy": 0.545,
+    "mae_return": 0.01694,
+    "note": "Out-of-sample walk-forward test on price features only. Sentiment is not part of this backtest because the sentiment history covers only the last 10 days."
+  },
+  "3690.HK": {
+    "model": "momentum OLS (5-day and 10-day momentum -> next-day return)",
+    "held_out_days": 11,
+    "directional_accuracy": 0.364,
+    "mae_return": 0.03165,
+    "note": "Out-of-sample walk-forward test on price features only. Sentiment is not part of this backtest because the sentiment history covers only the last 10 days."
+  },
+  "1810.HK": {
+    "model": "momentum OLS (5-day and 10-day momentum -> next-day return)",
+    "held_out_days": 11,
+    "directional_accuracy": 0.364,
+    "mae_return": 0.02438,
+    "note": "Out-of-sample walk-forward test on price features only. Sentiment is not part of this backtest because the sentiment history covers only the last 10 days."
+  },
+  "0005.HK": {
+    "model": "momentum OLS (5-day and 10-day momentum -> next-day return)",
+    "held_out_days": 11,
+    "directional_accuracy": 0.545,
+    "mae_return": 0.01119,
+    "note": "Out-of-sample walk-forward test on price features only. Sentiment is not part of this backtest because the sentiment history covers only the last 10 days."
+  },
+  "005930.KS": {
+    "model": "momentum OLS (5-day and 10-day momentum -> next-day return)",
+    "held_out_days": 11,
+    "directional_accuracy": 0.364,
+    "mae_return": 0.04088,
+    "note": "Out-of-sample walk-forward test on price features only. Sentiment is not part of this backtest because the sentiment history covers only the last 10 days."
+  },
+  "000660.KS": {
+    "model": "momentum OLS (5-day and 10-day momentum -> next-day return)",
+    "held_out_days": 11,
+    "directional_accuracy": 0.273,
+    "mae_return": 0.05342,
+    "note": "Out-of-sample walk-forward test on price features only. Sentiment is not part of this backtest because the sentiment history covers only the last 10 days."
+  },
+  "005380.KS": {
+    "model": "momentum OLS (5-day and 10-day momentum -> next-day return)",
+    "held_out_days": 11,
+    "directional_accuracy": 0.727,
+    "mae_return": 0.03969,
+    "note": "Out-of-sample walk-forward test on price features only. Sentiment is not part of this backtest because the sentiment history covers only the last 10 days."
+  },
+  "035420.KS": {
+    "model": "momentum OLS (5-day and 10-day momentum -> next-day return)",
+    "held_out_days": 11,
+    "directional_accuracy": 0.273,
+    "mae_return": 0.0248,
+    "note": "Out-of-sample walk-forward test on price features only. Sentiment is not part of this backtest because the sentiment history covers only the last 10 days."
+  },
+  "373220.KS": {
+    "model": "momentum OLS (5-day and 10-day momentum -> next-day return)",
+    "held_out_days": 11,
+    "directional_accuracy": 0.364,
+    "mae_return": 0.02968,
+    "note": "Out-of-sample walk-forward test on price features only. Sentiment is not part of this backtest because the sentiment history covers only the last 10 days."
+  }
+}

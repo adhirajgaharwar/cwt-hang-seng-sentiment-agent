@@ -1,0 +1,185 @@
+{
+  "query": "What are traders saying about Hang Seng's tech sector today?",
+  "sentiment": "neutral",
+  "confidence": 0.62,
+  "summary": "Hang Seng Tech sector sentiment is neutral (score 0.13, confidence 62%) from 12 posts across Alibaba Group Holding Limited, Tencent Holdings Ltd, Meituan, Xiaomi Corporation over the last 1 day(s). Trend: stable.",
+  "sources": [
+    {
+      "source": "Yahoo Finance News",
+      "sentiment": "neutral",
+      "score": 0.0,
+      "weight": 0.3,
+      "post_count": 4,
+      "data_status": "live",
+      "note": "8 live headlines from Yahoo Finance.",
+      "sample_posts": [
+        {
+          "text": "Jensen Huang’s Senate Grilling Felt Like “America’s Jack Ma Moment,” per Sequoia’s Shaun Maguire. Alibaba Shows What Came Next",
+          "author": "TIKR",
+          "timestamp": "2026-12-07T05:40:58Z",
+          "score": 0.0
+        },
+        {
+          "text": "Cathie Wood, David Tepper and Another Famous Investor Own Alibaba. Here’s Who Sold Recently",
+          "author": "TIKR",
+          "timestamp": "2026-12-07T00:50:19Z",
+          "score": 0.0
+        }
+      ]
+    },
+    {
+      "source": "Reddit (sample data)",
+      "sentiment": "neutral",
+      "score": 0.067,
+      "weight": 0.2,
+      "post_count": 2,
+      "data_status": "sample",
+      "note": "Live source unavailable (Reddit returned HTTP 403 (blocked).). Showing clearly-labelled sample data instead.",
+      "sample_posts": [
+        {
+          "text": "Tencent cloud revenue beat expectations this quarter. AI demand is real and the backlog keeps growing. Holding.",
+          "author": "sample_user_354",
+          "timestamp": "2026-12-06T16:27:53.021658Z",
+          "score": 0.6,
+          "is_sample": true
+        },
+        {
+          "text": "Weak guidance from Meituan again. The street wanted more and the stock is paying for it.",
+          "author": "sample_user_973",
+          "timestamp": "2026-12-07T10:28:01.051578Z",
+          "score": -0.333,
+          "is_sample": true
+        }
+      ]
+    },
+    {
+      "source": "LIHKG (sample data)",
+      "sentiment": "neutral",
+      "score": -0.083,
+      "weight": 0.2,
+      "post_count": 2,
+      "data_status": "sample",
+      "note": "Live source unavailable (LIHKG API returned HTTP 404.). Showing clearly-labelled sample data instead.",
+      "sample_posts": [
+        {
+          "text": "外资在买腾讯，但散户还在抛，分歧很大。",
+          "author": "sample_user_217",
+          "timestamp": "2026-12-06T21:27:53.760421Z",
+          "score": 0.0,
+          "is_sample": true
+        },
+        {
+          "text": "小米业绩不及预期，短期承压。",
+          "author": "sample_user_634",
+          "timestamp": "2026-12-07T14:28:10.383675Z",
+          "score": -0.333,
+          "is_sample": true
+        }
+      ]
+    },
+    {
+      "source": "AAStocks (sample data)",
+      "sentiment": "neutral",
+      "score": 0.0,
+      "weight": 0.15,
+      "post_count": 2,
+      "data_status": "sample",
+      "note": "Live source unavailable (AAStocks page loaded but no matching headlines found.). Showing clearly-labelled sample data instead.",
+      "sample_posts": [
+        {
+          "text": "Analysts cut their target price on Tencent after the latest results missed expectations.",
+          "author": "sample_user_633",
+          "timestamp": "2026-12-07T10:27:55.986068Z",
+          "score": -0.333,
+          "is_sample": true
+        },
+        {
+          "text": "Tencent shares rose after the broker upgraded the stock, citing stronger demand and a better margin outlook.",
+          "author": "sample_user_307",
+          "timestamp": "2026-12-06T16:27:55.986068Z",
+          "score": 0.333,
+          "is_sample": true
+        }
+      ]
+    },
+    {
+      "source": "Xueqiu (sample data)",
+      "sentiment": "moderately_positive",
+      "score": 0.25,
+      "weight": 0.15,
+      "post_count": 2,
+      "data_status": "sample",
+      "note": "Live source unavailable (Xueqiu request failed (WAF challenge): HTTP Error 400: Bad Request). Showing clearly-labelled sample data instead.",
+      "sample_posts": [
+        {
+          "text": "阿里巴巴三季度利润增长超预期，云计算是最大亮点。",
+          "author": "sample_user_907",
+          "timestamp": "2026-12-07T11:27:52.250192Z",
+          "score": 0.5,
+          "is_sample": true
+        },
+        {
+          "text": "腾讯三季度利润增长超预期，云计算是最大亮点。",
+          "author": "sample_user_479",
+          "timestamp": "2026-12-07T14:27:59.060653Z",
+          "score": 0.5,
+          "is_sample": true
+        }
+      ]
+    }
+  ],
+  "key_topics": [
+    "AI",
+    "demand",
+    "EV",
+    "cloud",
+    "revenue"
+  ],
+  "sentiment_trend": "stable",
+  "window_days": 1,
+  "data_note": "Live data from: Yahoo Finance News. Sample data (clearly labelled, used because the live source is blocked) from: Xueqiu (sample data).; Live data from: Yahoo Finance News. Sample data (clearly labelled, used because the live source is blocked) from: Reddit (sample data), LIHKG (sample data), AAStocks (sample data), Xueqiu (sample data).; Live data from: Yahoo Finance News. Sample data (clearly labelled, used because the live source is blocked) from: Reddit (sample data).; Live data from: Yahoo Finance News. Sample data (clearly labelled, used because the live source is blocked) from: LIHKG (sample data).",
+  "generated_at_utc": "2026-12-07T14:28:17.040996Z",
+  "model_note": "Rule-based multilingual keyword sentiment (no LLM key set); n+1 price forecast is a momentum OLS baseline plus a small sentiment tilt (see README for validation limits).",
+  "tickers": [
+    {
+      "ticker": "9988.HK",
+      "asset_name": "Alibaba Group Holding Limited",
+      "sentiment": "moderately_positive",
+      "score": 0.167,
+      "direction": "up",
+      "current_price": 84.55,
+      "predicted_price_next_day": 82.86,
+      "post_count": 5
+    },
+    {
+      "ticker": "0700.HK",
+      "asset_name": "Tencent Holdings Ltd",
+      "sentiment": "moderately_positive",
+      "score": 0.279,
+      "direction": "up",
+      "current_price": 339.2,
+      "predicted_price_next_day": 335.42,
+      "post_count": 5
+    },
+    {
+      "ticker": "3690.HK",
+      "asset_name": "Meituan",
+      "sentiment": "moderately_negative",
+      "score": -0.333,
+      "direction": "down",
+      "current_price": 66.05,
+      "predicted_price_next_day": 65.85,
+      "post_count": 1
+    },
+    {
+      "ticker": "1810.HK",
+      "asset_name": "Xiaomi Corporation",
+      "sentiment": "moderately_negative",
+      "score": -0.333,
+      "direction": "down",
+      "current_price": 24.2,
+      "predicted_price_next_day": 24.16,
+      "post_count": 1
+    }
+  ]
+}

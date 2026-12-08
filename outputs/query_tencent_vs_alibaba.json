@@ -1,0 +1,203 @@
+{
+  "query": "Compare sentiment on Tencent vs. Alibaba over the past month",
+  "sentiment": "neutral",
+  "confidence": 0.9,
+  "summary": "Over the last 30 days, Alibaba Group Holding Limited has the more positive sentiment (neutral, score 0.04) vs Tencent Holdings Ltd (neutral, score 0.02). Overall sentiment across both is neutral (confidence 90%).",
+  "sources": [
+    {
+      "source": "Yahoo Finance News",
+      "sentiment": "neutral",
+      "score": 0.0,
+      "weight": 0.3,
+      "post_count": 16,
+      "data_status": "live",
+      "note": "8 live headlines from Yahoo Finance.",
+      "sample_posts": [
+        {
+          "text": "Jensen Huang’s Senate Grilling Felt Like “America’s Jack Ma Moment,” per Sequoia’s Shaun Maguire. Alibaba Shows What Came Next",
+          "author": "TIKR",
+          "timestamp": "2026-12-07T05:40:58Z",
+          "score": 0.0
+        },
+        {
+          "text": "Cathie Wood, David Tepper and Another Famous Investor Own Alibaba. Here’s Who Sold Recently",
+          "author": "TIKR",
+          "timestamp": "2026-12-07T00:50:19Z",
+          "score": 0.0
+        },
+        {
+          "text": "TSMC Fell 26% From Its High. Next Week’s November Sales Will Show if China Curbs Hurt",
+          "author": "TIKR",
+          "timestamp": "2026-12-05T21:32:48Z",
+          "score": 0.0
+        }
+      ]
+    },
+    {
+      "source": "Reddit (sample data)",
+      "sentiment": "neutral",
+      "score": 0.117,
+      "weight": 0.2,
+      "post_count": 8,
+      "data_status": "sample",
+      "note": "Live source unavailable (Reddit request failed: Remote end closed connection without response). Showing clearly-labelled sample data instead.",
+      "sample_posts": [
+        {
+          "text": "Weak guidance from Alibaba again. The street wanted more and the stock is paying for it.",
+          "author": "sample_user_624",
+          "timestamp": "2026-12-05T17:27:30.334613Z",
+          "score": -0.333,
+          "is_sample": true
+        },
+        {
+          "text": "Every rally in Alibaba gets sold. Not touching it until it holds above the recent high for a week.",
+          "author": "sample_user_652",
+          "timestamp": "2026-12-04T19:27:30.334613Z",
+          "score": 0.333,
+          "is_sample": true
+        },
+        {
+          "text": "Tencent cloud revenue beat expectations this quarter. AI demand is real and the backlog keeps growing. Holding.",
+          "author": "sample_user_354",
+          "timestamp": "2026-12-06T16:27:37.728011Z",
+          "score": 0.6,
+          "is_sample": true
+        }
+      ]
+    },
+    {
+      "source": "LIHKG (sample data)",
+      "sentiment": "neutral",
+      "score": 0.021,
+      "weight": 0.2,
+      "post_count": 8,
+      "data_status": "sample",
+      "note": "Live source unavailable (LIHKG API returned HTTP 404.). Showing clearly-labelled sample data instead.",
+      "sample_posts": [
+        {
+          "text": "大盘拖累，阿里巴巴跟跌，短期先观望。",
+          "author": "sample_user_273",
+          "timestamp": "2026-12-04T04:27:30.889914Z",
+          "score": -0.333,
+          "is_sample": true
+        },
+        {
+          "text": "外资在买阿里巴巴，但散户还在抛，分歧很大。",
+          "author": "sample_user_380",
+          "timestamp": "2026-12-03T19:27:30.889914Z",
+          "score": 0.0,
+          "is_sample": true
+        },
+        {
+          "text": "外资在买腾讯，但散户还在抛，分歧很大。",
+          "author": "sample_user_217",
+          "timestamp": "2026-12-06T21:27:38.297506Z",
+          "score": 0.0,
+          "is_sample": true
+        }
+      ]
+    },
+    {
+      "source": "AAStocks (sample data)",
+      "sentiment": "neutral",
+      "score": 0.0,
+      "weight": 0.15,
+      "post_count": 4,
+      "data_status": "sample",
+      "note": "Live source unavailable (AAStocks page loaded but no matching headlines found.). Showing clearly-labelled sample data instead.",
+      "sample_posts": [
+        {
+          "text": "Alibaba shares rose after the broker upgraded the stock, citing stronger demand and a better margin outlook.",
+          "author": "sample_user_465",
+          "timestamp": "2026-12-03T08:27:33.790877Z",
+          "score": 0.333,
+          "is_sample": true
+        },
+        {
+          "text": "Analysts cut their target price on Alibaba after the latest results missed expectations.",
+          "author": "sample_user_565",
+          "timestamp": "2026-11-29T11:27:33.790877Z",
+          "score": -0.333,
+          "is_sample": true
+        },
+        {
+          "text": "Analysts cut their target price on Tencent after the latest results missed expectations.",
+          "author": "sample_user_633",
+          "timestamp": "2026-12-07T10:27:40.905540Z",
+          "score": -0.333,
+          "is_sample": true
+        }
+      ]
+    },
+    {
+      "source": "Xueqiu (sample data)",
+      "sentiment": "neutral",
+      "score": 0.0,
+      "weight": 0.15,
+      "post_count": 4,
+      "data_status": "sample",
+      "note": "Live source unavailable (Xueqiu request failed (WAF challenge): HTTP Error 400: Bad Request). Showing clearly-labelled sample data instead.",
+      "sample_posts": [
+        {
+          "text": "阿里巴巴三季度利润增长超预期，云计算是最大亮点。",
+          "author": "sample_user_907",
+          "timestamp": "2026-12-07T11:27:36.341350Z",
+          "score": 0.5,
+          "is_sample": true
+        },
+        {
+          "text": "监管风险还在，阿里巴巴短期难有大行情。",
+          "author": "sample_user_439",
+          "timestamp": "2026-11-28T10:27:36.341350Z",
+          "score": -0.5,
+          "is_sample": true
+        },
+        {
+          "text": "腾讯三季度利润增长超预期，云计算是最大亮点。",
+          "author": "sample_user_479",
+          "timestamp": "2026-12-07T14:27:44.579716Z",
+          "score": 0.5,
+          "is_sample": true
+        }
+      ]
+    }
+  ],
+  "key_topics": [
+    "AI",
+    "EV",
+    "demand",
+    "earnings",
+    "guidance"
+  ],
+  "sentiment_trend": "stable",
+  "window_days": 30,
+  "data_note": "Live data from: Yahoo Finance News. Sample data (clearly labelled, used because the live source is blocked) from: Reddit (sample data), LIHKG (sample data), AAStocks (sample data), Xueqiu (sample data).; Live data from: Yahoo Finance News. Sample data (clearly labelled, used because the live source is blocked) from: Reddit (sample data), LIHKG (sample data), AAStocks (sample data), Xueqiu (sample data).",
+  "generated_at_utc": "2026-12-07T14:27:45.080050Z",
+  "model_note": "Rule-based multilingual keyword sentiment (no LLM key set); n+1 price forecast is a momentum OLS baseline plus a small sentiment tilt (see README for validation limits).",
+  "comparison": {
+    "9988.HK": {
+      "asset_name": "Alibaba Group Holding Limited",
+      "sentiment": "neutral",
+      "score": 0.038,
+      "confidence": 0.92,
+      "direction": "neutral",
+      "current_price": 84.55,
+      "predicted_price_next_day": 82.84,
+      "predicted_change_pct": -2.02,
+      "support": 80.94999694824219,
+      "resistance": 89.30000305175781
+    },
+    "0700.HK": {
+      "asset_name": "Tencent Holdings Ltd",
+      "sentiment": "neutral",
+      "score": 0.017,
+      "confidence": 0.88,
+      "direction": "neutral",
+      "current_price": 339.2,
+      "predicted_price_next_day": 335.25,
+      "predicted_change_pct": -1.17,
+      "support": 334.20001220703125,
+      "resistance": 359.79998779296875
+    }
+  }
+}
