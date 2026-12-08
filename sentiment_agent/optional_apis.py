@@ -107,7 +107,17 @@ def fetch_apify_posts(query, actor_id=None, count=5):
     run_url = (
         f"{APIFY_API_BASE}/acts/{actor}/runs?token={token}&waitForFinish=120"
     )
-    payload = json.dumps({"search": query, "maxResults": count}).encode("utf-8")
+    # Actors differ in input shape: the Reddit scraper takes "searches" /
+    # "maxItems", others take "search" / "maxResults". Send both forms;
+    # actors ignore unknown fields.
+    payload = json.dumps(
+        {
+            "search": query,
+            "searches": [query],
+            "maxResults": count,
+            "maxItems": count,
+        }
+    ).encode("utf-8")
     req = urllib.request.Request(
         run_url,
         data=payload,
